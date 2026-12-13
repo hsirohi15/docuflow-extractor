@@ -1,0 +1,11 @@
+FreshRoast Coffee & Bakery
+Receipt #: REC-88412
+Date: 2026-11-14
+
+Artisan Espresso   2   $4.50   $9.00
+Almond Croissant   1   $5.00   $5.00
+
+Subtotal: $14.00
+Tax: $1.12
+Total: $15.12
+Thank you for shopping with us!

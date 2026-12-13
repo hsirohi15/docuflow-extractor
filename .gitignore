@@ -1,0 +1,19 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+venv/
+.venv/
+env/
+
+# Environment variables
+.env
+
+# Temporary uploads & local test artifacts
+temp_uploads/
+.pytest_cache/
+.coverage
+
+# IDE
+.vscode/
+.idea/
