@@ -46,7 +46,7 @@ flowchart TD
 
 ### 1. Clone & Create Virtual Environment
 ```bash
-git clone https://github.com/<your-username>/docuflow-extractor.git
+git clone https://github.com/hsirohi15/docuflow-extractor.git
 cd docuflow-extractor
 
 python -m venv venv
